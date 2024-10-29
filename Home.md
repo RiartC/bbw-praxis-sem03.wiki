@@ -71,8 +71,15 @@ Wir haben den Auftrag bekommen, eine Website über ein Hobby oder über etwas, d
 ### Videoplanung 
 
 Im Video soll ein kurzer Einblick vom Training sein. Es soll Actionreich editiert sein. Ich muss mein Box-Gym fragen, ob ich ein Video drehen darf, wenn nicht mache ich es auf der Terrasse.
+![image](https://github.com/user-attachments/assets/21a04ae7-d074-4625-bee5-035c497ccc08)
+
 
 ### Bildergalerie-Planung
 
 Für meine "Über uns" Seite brauche ich Bilder von Personen um die Trainer, Wettkämpfer usw. aufzufüllen. Ich habe ein paar in der Klasse gefragt, ob sie mitmachen würden und sie haben zugestimmt. Falls sich das dann doch ändern würde, würde ich Freunde fragen.
 Ich brauche noch Bilder, die die verschiedenen Trainings zeigen, da habe ich mir überlegt, dass ich etwas zeichne oder Bilder im Fitnessstudio mache.
+
+![image](https://github.com/user-attachments/assets/76018d63-d555-4f69-8ad3-5a2c9b3eeb27)
+![image](https://github.com/user-attachments/assets/9324776c-edef-4af7-b634-b4a5443396c4)
+
+
