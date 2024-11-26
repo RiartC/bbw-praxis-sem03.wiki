@@ -82,4 +82,6 @@ Ich brauche noch Bilder, die die verschiedenen Trainings zeigen, da habe ich mir
 ![image](https://github.com/user-attachments/assets/76018d63-d555-4f69-8ad3-5a2c9b3eeb27)
 ![image](https://github.com/user-attachments/assets/9324776c-edef-4af7-b634-b4a5443396c4)
 
+## Daily:
 
+26.11
