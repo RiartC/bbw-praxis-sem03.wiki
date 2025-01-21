@@ -84,63 +84,63 @@ Ich brauche noch Bilder, die die verschiedenen Trainings zeigen, da habe ich mir
 
 ## Journal:
 
-27.08-08.10.2024:
+### 27.08-08.10.2024:
 
-Zeitplan (siehe weiter oben)
-
-15.10.2024
-
-React Projekt erstellt und angefangen mit der Website
+In dieser Zeit habe ich einen Zeitplan für mein Projekt erstellt, um die einzelnen Arbeitsschritte und Meilensteine übersichtlich zu strukturieren. (Zeitplan: siehe oben)
 
 
-22.10.2024
+### 15.10.2024
 
-Die Seite von "Home" erstellt (ohne CSS)
-
-
-29.10.2024
-
-Die Seite "Training" angefangen und fast fertig
+Beginn des eigentlichen Projekts: Ich habe ein neues React-Projekt initialisiert und die grundlegenden Strukturen der Website angelegt.
 
 
-5.11.2024
+### 22.10.2024
 
-Die Seite Training auch fertig erstellt und mit der Seite "Über uns" angefagnen
-
-
-12.11.2024
-
-Die Seite "Über uns" fertig gemacht und mit der Seite Kontakt auch fertig 
+Die erste konkrete Seite, "Home", habe ich erstellt. Zunächst lag der Fokus auf der funktionalen Entwicklung der Inhalte, weshalb ich die Gestaltung (CSS) erst ausgelassen habe. Ziel war es, eine solide Basis für die späteren Schritte zu schaffen.
 
 
-19.11.2024
+### 29.10.2024
 
-Optimierung der Texte meiner Website und das CSS dazu erstellt
-
-
-26.11.2024
-
-Die Navigation mit React Router gemacht
+An diesem Tag begann ich mit der Entwicklung der Seite "Training". Der Inhalt und die Grundstruktur wurden fast vollständig fertiggestellt. Dies umfasste die Platzierung von Texten und die grundlegende Anordnung von Elementen.
 
 
-03.12-17.12.2024
+### 5.11.2024
 
-Ideen gesammelt um die Website besser zu machen. Und dann die Ideen umgesetzt
-
-
-07.01.2025
-
-Ideen für mein Video gesucht
+Die Seite "Training" wurde vollständig fertiggestellt. Anschliessend habe ich mit der Arbeit an der Seite "Über uns" begonnen. Hierbei habe ich mich zunächst auf den inhaltlichen Aufbau konzentriert.
 
 
-14.01.2025
+### 12.11.2024
 
-Weitere Ideen für mein Video und für meine Website gesammelt
+Die Seite "Über uns" ist abgeschlossen. Zusätzlich habe ich an diesem Tag die Seite "Kontakt" erstellt und ebenfalls fertiggestellt. Dabei habe ich die wichtigsten Kontaktmöglichkeiten und ein Formular eingefügt.
 
 
-21.01.2025
+### 19.11.2024
 
-Die Videos und Bilder vor 1-2 Tagen eingefügt und ein CSS dazu gemacht.
-Die gesamte Seite versucht zu perfektionieren
+Optimierung der Inhalte meiner Website: Ich habe alle Texte überarbeitet, um sie verständlicher und ansprechender zu gestalten. Dazu habe ich das CSS für die Seiten geschrieben, um ein professionelles Erscheinungsbild zu haben.
+
+
+### 26.11.2024
+
+Ich habe die Navigation der Website mithilfe von React Router implementiert. Dies ermöglichte eine bessere Navigation zwischen den verschiedenen Seiten und machte die Website benutzerfreundlicher. Mit dem React Router habe ich eine bessere Navigation als davor.
+
+
+### 03.12-17.12.2024
+
+Während dieser Zeit habe ich an Ideen gearbeitet, wie ich die Website verbessern kann. Ich habe Vorschläge gesammelt und einige der besten Ideen umgesetzt. Dies betraf sowohl funktionale als auch visuelle Optimierungen.
+
+
+### 07.01.2025
+
+Ich habe nach kreativen Ansätzen für ein Video gesucht, das die Website ergänzen soll. Ziel war es, Inhalte zu finden, die sowohl die Botschaft der Website als auch deren Stil unterstützen.
+
+
+### 14.01.2025
+
+An diesem Tag habe ich weitere Ideen für das Video gesammelt und gleichzeitig nach Verbesserungsmöglichkeiten für die Website gesucht. Der Fokus lag darauf, kreative Ansätze zu finden.
+
+
+### 21.01.2025
+
+Ich habe in den letzten Tagen Videos und Bilder in die Website integriert. Diese wurden passend eingefügt und mit CSS gestaltet, um ein ansprechendes Gesamtbild zu schaffen. Abschliessend habe ich die gesamte Website überarbeitet, um sie so perfekt wie möglich zu gestalten.
 
 
