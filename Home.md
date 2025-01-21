@@ -85,46 +85,57 @@ Ich brauche noch Bilder, die die verschiedenen Trainings zeigen, da habe ich mir
 ## Journal:
 
 27.08-08.10.2024:
-Zeitplan
+
+Zeitplan (siehe weiter oben)
 
 15.10.2024
+
 React Projekt erstellt und angefangen mit der Website
 
 
 22.10.2024
+
 Die Seite von "Home" erstellt (ohne CSS)
 
 
 29.10.2024
+
 Die Seite "Training" angefangen und fast fertig
 
 
 5.11.2024
+
 Die Seite Training auch fertig erstellt und mit der Seite "Über uns" angefagnen
 
 
 12.11.2024
+
 Die Seite "Über uns" fertig gemacht und mit der Seite Kontakt auch fertig 
 
 
 19.11.2024
+
 Optimierung der Texte meiner Website und das CSS dazu erstellt
 
 
 26.11.2024
+
 Die Navigation mit React Router gemacht
 
 
 03.12-17.12.2024
+
 Ideen gesammelt um die Website besser zu machen. Und dann die Ideen umgesetzt
 
 
 07.01.2025
+
 Ideen für mein Video gesucht
 
 
 14.01.2025
-Weitere Ideen gesammelt
+
+Weitere Ideen für mein Video und für meine Website gesammelt
 
 
 21.01.2025
