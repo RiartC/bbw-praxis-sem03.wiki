@@ -82,6 +82,54 @@ Ich brauche noch Bilder, die die verschiedenen Trainings zeigen, da habe ich mir
 ![image](https://github.com/user-attachments/assets/76018d63-d555-4f69-8ad3-5a2c9b3eeb27)
 ![image](https://github.com/user-attachments/assets/9324776c-edef-4af7-b634-b4a5443396c4)
 
-## Daily:
+## Journal:
 
-26.11
+27.08-08.10.2024:
+Zeitplan
+
+15.10.2024
+React Projekt erstellt und angefangen mit der Website
+
+
+22.10.2024
+Die Seite von "Home" erstellt (ohne CSS)
+
+
+29.10.2024
+Die Seite "Training" angefangen und fast fertig
+
+
+5.11.2024
+Die Seite Training auch fertig erstellt und mit der Seite "Über uns" angefagnen
+
+
+12.11.2024
+Die Seite "Über uns" fertig gemacht und mit der Seite Kontakt auch fertig 
+
+
+19.11.2024
+Optimierung der Texte meiner Website und das CSS dazu erstellt
+
+
+26.11.2024
+Die Navigation mit React Router gemacht
+
+
+03.12-17.12.2024
+Ideen gesammelt um die Website besser zu machen. Und dann die Ideen umgesetzt
+
+
+07.01.2025
+Ideen für mein Video gesucht
+
+
+14.01.2025
+Weitere Ideen gesammelt
+
+
+21.01.2025
+
+Die Videos und Bilder vor 1-2 Tagen eingefügt und ein CSS dazu gemacht.
+Die gesamte Seite versucht zu perfektionieren
+
+
